@@ -51,7 +51,7 @@ These images were rendered with AI assistance from the actual source and test ru
 
 I used ChatGPT to help me understand the assessment requirements, explain programming concepts in simpler language and organise my ideas for the 500-word explanation. It also helped me improve the clarity of my writing and identify relevant academic references. I reviewed the suggestions and used them to support my understanding while working on my portfolio.
 
-I also used Figma Make to generate an initial draft of the explanation, develop and run selected test checks, and render the labelled evidence images from the lab code and test output.
+I also used Figma Make to polish the wording and organisation of this README. It helped generate an initial draft of the explanation, develop and run selected test checks, and render the labelled evidence images from the lab code and test output.
 
 ## References
 
