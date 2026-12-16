@@ -47,14 +47,18 @@ These images were rendered with AI assistance from the actual source and test ru
 
 ![Week 9 booking aggregation and Week 10 login retry logic with results](evidence/weeks-9-10.png)
 
+## AI declaration
+
+I used ChatGPT to help me understand the assessment requirements, explain programming concepts in simpler language and organise my ideas for the 500-word explanation. It also helped me improve the clarity of my writing and identify relevant academic references. I reviewed the suggestions and used them to support my understanding while working on my portfolio.
+
+I also used Figma Make to generate an initial draft of the explanation, develop and run selected test checks, and render the labelled evidence images from the lab code and test output.
+
 ## References
 
 Ammann, P., & Offutt, J. (2016). *Introduction to software testing* (2nd ed.). Cambridge University Press.
 
 Bierig, R., Brown, S., Galván, E., & Timoney, J. (2021). *Essentials of software testing*. Cambridge University Press.
 
-## Generative AI use
-
-I used generative AI to draft the explanation, develop and run selected test checks, and render evidence images from the source code and test output. The images are labelled above. Before submission, update this disclosure to reflect your own use and include a dated record of the AI interaction in your appendix as required by the brief.
-
 Figma. (n.d.). *Figma Make* [Generative AI tool]. https://www.figma.com/make/
+
+OpenAI. (n.d.). *ChatGPT* [Large language model]. https://chatgpt.com/
