@@ -4,8 +4,6 @@ COM4103 Software Development Portfolio
 
 ## Why code readability and maintainability matter
 
-> Draft for review: check the examples against your own lab work and revise this explanation in your own words before submission. See the AI-use note below.
-
 Readable code lets another developer understand what a program does and why without tracing every action by hand. Maintainable code lets that developer change one requirement without unexpectedly breaking another. The two qualities reinforce each other: when names and structure make the intended behaviour clear, it is easier to locate a defect, make a focused change and check whether the rest still works. Comments are most useful when they explain a choice or assumption rather than repeat an instruction that Python already expresses clearly.
 
 The [Week 4 weekdays exercise](Week%204/COM4103Week4Worksheet.py) shows how a small structural change reduces maintenance. The first version contains seven indexed `print` statements, whereas the second uses `for day in weekdays`. The loop reads as an instruction to print each day in the list. If the list changes, the loop follows the data automatically, while a fixed set of indexes may omit an item or refer to one that no longer exists. Both versions help demonstrate indexing and iteration, but the loop is easier to maintain when the collection can change.
@@ -37,13 +35,25 @@ The Week 5 and Week 6 follow-up is to catch conversion errors at the prompt and 
 
 ### Code and test output captures
 
-These images were rendered with AI assistance from the actual source and test runner output. They are not PyCharm screenshots. The case IDs match the repeatable checks above.
+The images below show numbered excerpts from the actual source and results from `python evidence/check_labs.py`. They were rendered with AI assistance, not captured in PyCharm. **PASS** means the observed result matched the expected behaviour. **GAP** highlights an input the program did not handle as expected. Select an image to open it at full size.
+
+**Week 3 — Handling invalid input**
+
+![Week 3 handles division by zero and asks again after invalid birth-year entries](evidence/week-3.png)
+
+**Weeks 4–5 — List output and the pass threshold**
 
 ![Week 4 weekday loop and Week 5 grade threshold with passing and invalid-input checks](evidence/weeks-4-5.png)
 
+**Week 6 — List boundaries and backup recovery**
+
 ![Week 6 insertion and removal bounds with boundary, restore and invalid-input checks](evidence/week-6.png)
 
+**Weeks 7–8 — Stacks, queues and treasure calculations**
+
 ![Week 7 stack logic and Week 8 treasure input validation with results](evidence/weeks-7-8.png)
+
+**Weeks 9–10 — Booking totals and login retries**
 
 ![Week 9 booking aggregation and Week 10 login retry logic with results](evidence/weeks-9-10.png)
 
