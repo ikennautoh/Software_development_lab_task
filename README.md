@@ -35,25 +35,13 @@ The Week 5 and Week 6 follow-up is to catch conversion errors at the prompt and 
 
 ### Code and test output captures
 
-The images below show numbered excerpts from the actual source and results from `python evidence/check_labs.py`. They were rendered with AI assistance, not captured in PyCharm. **PASS** means the observed result matched the expected behaviour. **GAP** highlights an input the program did not handle as expected. Select an image to open it at full size.
-
-**Week 3 — Handling invalid input**
-
-![Week 3 handles division by zero and asks again after invalid birth-year entries](evidence/week-3.png)
-
-**Weeks 4–5 — List output and the pass threshold**
+These images were rendered with AI assistance from the actual source and test runner output. They are not PyCharm screenshots. The case IDs match the repeatable checks above.
 
 ![Week 4 weekday loop and Week 5 grade threshold with passing and invalid-input checks](evidence/weeks-4-5.png)
 
-**Week 6 — List boundaries and backup recovery**
-
 ![Week 6 insertion and removal bounds with boundary, restore and invalid-input checks](evidence/week-6.png)
 
-**Weeks 7–8 — Stacks, queues and treasure calculations**
-
 ![Week 7 stack logic and Week 8 treasure input validation with results](evidence/weeks-7-8.png)
-
-**Weeks 9–10 — Booking totals and login retries**
 
 ![Week 9 booking aggregation and Week 10 login retry logic with results](evidence/weeks-9-10.png)
 
@@ -61,7 +49,7 @@ The images below show numbered excerpts from the actual source and results from 
 
 I used ChatGPT to help me understand the assessment requirements, explain programming concepts in simpler language and organise my ideas for the 500-word explanation. It also helped me improve the clarity of my writing and identify relevant academic references. I reviewed the suggestions and used them to support my understanding while working on my portfolio.
 
-I also used Figma Make to polish the wording and organisation of this README. It helped generate an initial draft of the explanation, develop and run selected test checks, and render the labelled evidence images from the lab code and test output.
+I also used Figma Make to help with my testing. It helped me develop and run checks for normal inputs, boundary values and invalid inputs, and create the labelled evidence images from the lab code and actual test results. I also used it to generate an initial draft of the explanation and polish the wording and organisation of this README.
 
 ## References
 
